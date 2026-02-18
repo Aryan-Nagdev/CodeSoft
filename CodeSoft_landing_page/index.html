@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Novus Digital | Architects of Tomorrow's Technology</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Syne:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ─── PARTICLES ─── -->
+<canvas id="particles-canvas"></canvas>
+
+<!-- ═══════════════════════════════════════
+     NAVBAR
+════════════════════════════════════════ -->
+<header id="header">
+    <div class="logo">NOVUS DIGITAL</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#process">Process</a>
+        <a href="#contact" class="nav-cta">Get Started</a>
+    </nav>
+</header>
+
+<!-- ═══════════════════════════════════════
+     HERO
+════════════════════════════════════════ -->
+<section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+        <div class="hero-badge">
+            <span class="dot"></span>
+            Next-Gen Technology Company
+        </div>
+
+        <h1>
+            <span class="line1">Architects of</span>
+            <span class="line2">Tomorrow's Technology</span>
+        </h1>
+
+        <p>Innovating cloud, mobile and digital ecosystems with intelligence, security, and unparalleled performance at every scale.</p>
+
+        <div class="hero-btns">
+            <a href="#services" class="btn-primary">Explore Services</a>
+            <a href="#about"    class="btn-outline">Learn More &rarr;</a>
+        </div>
+    </div>
+
+    <div class="hero-scroll">
+        <div class="scroll-line"></div>
+        Scroll
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     STATS
+════════════════════════════════════════ -->
+<div class="stats">
+    <div class="stat-item reveal delay-1">
+        <span class="stat-num" data-count="250">0</span>
+        <span class="stat-label">Projects Delivered</span>
+    </div>
+    <div class="stat-item reveal delay-2">
+        <span class="stat-num" data-count="98">0</span>
+        <span class="stat-label">Client Satisfaction %</span>
+    </div>
+    <div class="stat-item reveal delay-3">
+        <span class="stat-num" data-count="12">0</span>
+        <span class="stat-label">Years of Excellence</span>
+    </div>
+    <div class="stat-item reveal delay-4">
+        <span class="stat-num" data-count="40">0</span>
+        <span class="stat-label">Expert Engineers</span>
+    </div>
+</div>
+
+<!-- ═══════════════════════════════════════
+     SERVICES
+════════════════════════════════════════ -->
+<section class="services" id="services">
+
+    <div class="services-header reveal">
+        <div class="section-tag">What We Offer</div>
+        <h2 class="section-title">Our Core Expertise</h2>
+        <p class="section-sub">End-to-end digital transformation — from pixel-perfect interfaces to bulletproof cloud infrastructure.</p>
+    </div>
+
+    <div class="cards-grid">
+
+        <!-- Card 1 – Web -->
+        <div class="card reveal delay-1">
+            <div class="card-img-wrap">
+                <img src="images/A_WEB.png" alt="Web Development">
+                <div class="card-img-overlay"></div>
+                <div class="card-icon">&#128421;&#65039;</div>
+            </div>
+            <div class="card-body">
+                <h3>Web Development</h3>
+                <p>High-performance, scalable web platforms engineered with modern technologies. From React SPAs to enterprise-grade backends.</p>
+                <div class="card-tags">
+                    <span class="tag">React</span>
+                    <span class="tag">Node.js</span>
+                    <span class="tag">Next.js</span>
+                </div>
+            </div>
+            <div class="card-arrow">&rarr;</div>
+        </div>
+
+        <!-- Card 2 – App -->
+        <div class="card reveal delay-2">
+            <div class="card-img-wrap">
+                <img src="images/A_APP.png" alt="App Development">
+                <div class="card-img-overlay"></div>
+                <div class="card-icon">&#128241;</div>
+            </div>
+            <div class="card-body">
+                <h3>App Development</h3>
+                <p>Immersive mobile applications designed for seamless user experience across iOS and Android with blazing performance.</p>
+                <div class="card-tags">
+                    <span class="tag">iOS</span>
+                    <span class="tag">Android</span>
+                    <span class="tag">Flutter</span>
+                </div>
+            </div>
+            <div class="card-arrow">&rarr;</div>
+        </div>
+
+        <!-- Card 3 – Cloud -->
+        <div class="card reveal delay-3">
+            <div class="card-img-wrap">
+                <img src="images/A_Cloud.png" alt="Cloud Security">
+                <div class="card-img-overlay"></div>
+                <div class="card-icon">&#9925;&#65039;</div>
+            </div>
+            <div class="card-body">
+                <h3>Cloud Security</h3>
+                <p>Enterprise cloud infrastructure with advanced cybersecurity solutions. Zero-trust architecture and real-time threat detection.</p>
+                <div class="card-tags">
+                    <span class="tag">AWS</span>
+                    <span class="tag">Zero-Trust</span>
+                    <span class="tag">DevSecOps</span>
+                </div>
+            </div>
+            <div class="card-arrow">&rarr;</div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     FEATURES  (Why Choose Us)
+════════════════════════════════════════ -->
+<section class="features" id="features">
+    <div class="features-grid">
+
+        <!-- Visual side -->
+        <div class="features-visual reveal-left">
+            <img src="images/A_About_section.png" alt="Our Team at Work">
+            <div class="floating-badge floating-badge-1">
+                <div class="badge-value">99.9%</div>
+                <div class="badge-label">Uptime SLA</div>
+            </div>
+            <div class="floating-badge floating-badge-2">
+                <div class="badge-value">2x</div>
+                <div class="badge-label">Faster Delivery</div>
+            </div>
+        </div>
+
+        <!-- Text side -->
+        <div class="reveal-right">
+            <div class="section-tag">Why Choose Us</div>
+            <h2 class="section-title">Built for the<br>Digital Future</h2>
+            <p class="section-sub" style="margin-bottom:40px;">We combine deep technical expertise with creative vision to deliver solutions that don't just work — they inspire.</p>
+
+            <div class="features-list">
+
+                <div class="feature-item">
+                    <div class="feature-icon">&#9889;</div>
+                    <div class="feature-text">
+                        <h4>Lightning Performance</h4>
+                        <p>Optimized architectures delivering sub-100ms response times at massive scale, globally distributed.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">&#128737;&#65039;</div>
+                    <div class="feature-text">
+                        <h4>Enterprise Security</h4>
+                        <p>Bank-grade encryption, SOC 2 compliance, and continuous vulnerability monitoring built in from day one.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">&#129302;</div>
+                    <div class="feature-text">
+                        <h4>AI-Powered Intelligence</h4>
+                        <p>Machine learning integrations that adapt, predict, and automate — turning data into competitive advantage.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">&#127758;</div>
+                    <div class="feature-text">
+                        <h4>Global Infrastructure</h4>
+                        <p>Multi-region deployments across 15+ data centers ensuring your users always get the fastest experience.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     ABOUT
+════════════════════════════════════════ -->
+<section class="about" id="about">
+
+    <div class="about-img-wrap reveal-left">
+        <div class="about-glow"></div>
+        <img src="images/A_About_section.png" alt="About Novus Digital">
+    </div>
+
+    <div class="about-text-side reveal-right">
+        <div class="section-tag">Our Story</div>
+        <h2 class="section-title">Who We Are</h2>
+        <p class="section-sub">Novus Digital is a visionary technology company delivering cutting-edge digital transformation strategies. We blend innovation, intelligence, and performance to build solutions for the future — today.</p>
+
+        <div class="about-pills">
+            <span class="pill">&#128640; Innovation-First</span>
+            <span class="pill">&#128274; Security-Grade</span>
+            <span class="pill">&#127757; Global Reach</span>
+            <span class="pill">&#9881;&#65039; Agile Delivery</span>
+            <span class="pill">&#129309; Client-Centric</span>
+        </div>
+
+        <div class="about-progress">
+            <div class="progress-item">
+                <div class="progress-label">
+                    <span>Web &amp; Mobile Development</span><span>95%</span>
+                </div>
+                <div class="progress-bar-bg">
+                    <div class="progress-bar-fill" data-width="95"></div>
+                </div>
+            </div>
+            <div class="progress-item">
+                <div class="progress-label">
+                    <span>Cloud Architecture</span><span>92%</span>
+                </div>
+                <div class="progress-bar-bg">
+                    <div class="progress-bar-fill" data-width="92"></div>
+                </div>
+            </div>
+            <div class="progress-item">
+                <div class="progress-label">
+                    <span>Cybersecurity</span><span>88%</span>
+                </div>
+                <div class="progress-bar-bg">
+                    <div class="progress-bar-fill" data-width="88"></div>
+                </div>
+            </div>
+            <div class="progress-item">
+                <div class="progress-label">
+                    <span>AI &amp; Machine Learning</span><span>85%</span>
+                </div>
+                <div class="progress-bar-bg">
+                    <div class="progress-bar-fill" data-width="85"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<!-- ═══════════════════════════════════════
+     PROCESS
+════════════════════════════════════════ -->
+<section class="process" id="process">
+
+    <div class="process-header reveal">
+        <div class="section-tag">How We Work</div>
+        <h2 class="section-title">Our Process</h2>
+        <p class="section-sub">A proven framework that delivers exceptional results every single time.</p>
+    </div>
+
+    <div class="process-steps">
+
+        <div class="step reveal delay-1">
+            <div class="step-num">01</div>
+            <div class="step-icon-wrap">&#128269;</div>
+            <h3>Discovery</h3>
+            <p>Deep-dive into your vision, goals, and technical requirements to craft the perfect strategy.</p>
+        </div>
+
+        <div class="step reveal delay-2">
+            <div class="step-num">02</div>
+            <div class="step-icon-wrap">&#127912;</div>
+            <h3>Design</h3>
+            <p>Pixel-perfect UI/UX design with interactive prototypes refined through user testing cycles.</p>
+        </div>
+
+        <div class="step reveal delay-3">
+            <div class="step-num">03</div>
+            <div class="step-icon-wrap">&#9881;&#65039;</div>
+            <h3>Build</h3>
+            <p>Agile development with continuous integration, automated testing, and weekly deliverables.</p>
+        </div>
+
+        <div class="step reveal delay-4">
+            <div class="step-num">04</div>
+            <div class="step-icon-wrap">&#128640;</div>
+            <h3>Launch</h3>
+            <p>Seamless deployment with ongoing monitoring, optimization, and 24/7 support included.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     TESTIMONIALS
+════════════════════════════════════════ -->
+<section class="testimonials">
+
+    <div class="testimonials-header reveal">
+        <div class="section-tag">Client Voices</div>
+        <h2 class="section-title">What Our Clients Say</h2>
+        <p class="section-sub">Trusted by forward-thinking companies across the globe.</p>
+    </div>
+
+    <div class="testimonials-grid">
+
+        <div class="testimonial-card reveal delay-1">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">"Novus Digital transformed our entire digital infrastructure. Their cloud security solutions reduced our incident response time by 80%. Absolutely world-class team."</p>
+            <div class="testimonial-author">
+                <div class="author-avatar">MR</div>
+                <div>
+                    <div class="author-name">Marcus Reyes</div>
+                    <div class="author-role">CTO, Apex Fintech</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="testimonial-card reveal delay-2">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">"The mobile app they built for us hit 500K downloads in the first month. The UX is flawless and performance is exceptional. They don't just deliver — they over-deliver."</p>
+            <div class="testimonial-author">
+                <div class="author-avatar">SL</div>
+                <div>
+                    <div class="author-name">Sarah Liu</div>
+                    <div class="author-role">CEO, Momentum Health</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="testimonial-card reveal delay-3">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">"Working with Novus felt like having a world-class tech team embedded within our company. Their attention to detail, speed, and communication were unlike anything we'd experienced."</p>
+            <div class="testimonial-author">
+                <div class="author-avatar">JK</div>
+                <div>
+                    <div class="author-name">James Kovacs</div>
+                    <div class="author-role">VP Engineering, Orion Labs</div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     CONTACT
+════════════════════════════════════════ -->
+<section class="contact" id="contact">
+    <div class="contact-glow"></div>
+
+    <div class="contact-inner reveal">
+        <div class="section-tag">Let's Talk</div>
+        <h2 class="section-title">Ready to Build<br>the Future?</h2>
+        <p>Have a project in mind? We'd love to hear about it. Drop us a message and we'll get back to you within 24 hours.</p>
+
+        <div class="contact-form">
+            <div class="form-group">
+                <label>First Name</label>
+                <input type="text" placeholder="John">
+            </div>
+            <div class="form-group">
+                <label>Last Name</label>
+                <input type="text" placeholder="Doe">
+            </div>
+            <div class="form-group full">
+                <label>Email Address</label>
+                <input type="email" placeholder="john@company.com">
+            </div>
+            <div class="form-group full">
+                <label>Project Details</label>
+                <textarea placeholder="Tell us about your project..."></textarea>
+            </div>
+        </div>
+
+        <a href="#" class="btn-primary">Send Message &rarr;</a>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     FOOTER
+════════════════════════════════════════ -->
+<footer>
+    <div class="footer-top">
+
+        <div class="footer-brand">
+            <div class="logo">NOVUS DIGITAL</div>
+            <p>Architects of tomorrow's technology. Building the digital future with intelligence, innovation, and uncompromising quality.</p>
+            <div class="footer-social">
+                <a href="#" class="social-btn">&#120143;</a>
+                <a href="#" class="social-btn">in</a>
+                <a href="#" class="social-btn">gh</a>
+                <a href="#" class="social-btn">yt</a>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h4>Services</h4>
+            <a href="#">Web Development</a>
+            <a href="#">Mobile Apps</a>
+            <a href="#">Cloud Security</a>
+            <a href="#">AI Integration</a>
+            <a href="#">UI/UX Design</a>
+        </div>
+
+        <div class="footer-col">
+            <h4>Company</h4>
+            <a href="#">About Us</a>
+            <a href="#">Our Team</a>
+            <a href="#">Careers</a>
+            <a href="#">Blog</a>
+            <a href="#">Press Kit</a>
+        </div>
+
+        <div class="footer-col">
+            <h4>Contact</h4>
+            <a href="#"><span class="__cf_email__" data-cfemail="93fbf6fffffcd3fdfce5e6e0f7faf4fae7f2ffbdfafc">[email&#160;protected]</span></a>
+            <a href="#">+1 (800) 000-0000</a>
+            <a href="#">New York, NY</a>
+            <a href="#">London, UK</a>
+            <a href="#">Privacy Policy</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <span>&copy; 2026 <span>Novus Digital</span>. All Rights Reserved.</span>
+        <span>Engineered with <span>&hearts;</span> for the future</span>
+    </div>
+</footer>
+
+<!-- ═══════════════════════════════════════
+     JAVASCRIPT
+════════════════════════════════════════ -->
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+
+/* ─── PARTICLES ─── */
+const canvas = document.getElementById('particles-canvas');
+const ctx    = canvas.getContext('2d');
+
+function resizeCanvas() {
+    canvas.width  = window.innerWidth;
+    canvas.height = window.innerHeight;
+}
+resizeCanvas();
+window.addEventListener('resize', resizeCanvas);
+
+var particles = [];
+for (var i = 0; i < 80; i++) {
+    particles.push({
+        x:       Math.random() * canvas.width,
+        y:       Math.random() * canvas.height,
+        vx:      (Math.random() - 0.5) * 0.4,
+        vy:      (Math.random() - 0.5) * 0.4,
+        r:       Math.random() * 1.5 + 0.5,
+        opacity: Math.random() * 0.5 + 0.1
+    });
+}
+
+(function drawParticles() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    for (var i = 0; i < particles.length; i++) {
+        var p = particles[i];
+        p.x += p.vx;
+        p.y += p.vy;
+        if (p.x < 0 || p.x > canvas.width)  p.vx *= -1;
+        if (p.y < 0 || p.y > canvas.height) p.vy *= -1;
+
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fillStyle = 'rgba(0,245,255,' + p.opacity + ')';
+        ctx.fill();
+
+        for (var j = i + 1; j < particles.length; j++) {
+            var dx   = p.x - particles[j].x;
+            var dy   = p.y - particles[j].y;
+            var dist = Math.sqrt(dx * dx + dy * dy);
+            if (dist < 120) {
+                ctx.beginPath();
+                ctx.moveTo(p.x, p.y);
+                ctx.lineTo(particles[j].x, particles[j].y);
+                ctx.strokeStyle = 'rgba(0,245,255,' + (0.08 * (1 - dist / 120)) + ')';
+                ctx.lineWidth   = 0.5;
+                ctx.stroke();
+            }
+        }
+    }
+    requestAnimationFrame(drawParticles);
+})();
+
+/* ─── HEADER SHRINK ON SCROLL ─── */
+var header = document.getElementById('header');
+window.addEventListener('scroll', function() {
+    if (window.scrollY > 60) {
+        header.classList.add('scrolled');
+    } else {
+        header.classList.remove('scrolled');
+    }
+});
+
+/* ─── SCROLL REVEAL ─── */
+var revealObserver = new IntersectionObserver(function(entries) {
+    entries.forEach(function(e) {
+        if (e.isIntersecting) e.target.classList.add('visible');
+    });
+}, { threshold: 0.12 });
+
+document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(function(el) {
+    revealObserver.observe(el);
+});
+
+/* ─── COUNTER ANIMATION ─── */
+var counterObserver = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+        if (!entry.isIntersecting) return;
+        var el     = entry.target;
+        var target = parseInt(el.dataset.count);
+        var suffix = el.dataset.count === '98' ? '%' : '+';
+        var current = 0;
+        var step    = target / 60;
+        var timer   = setInterval(function() {
+            current += step;
+            if (current >= target) {
+                el.textContent = target + suffix;
+                clearInterval(timer);
+            } else {
+                el.textContent = Math.floor(current) + suffix;
+            }
+        }, 20);
+        counterObserver.unobserve(el);
+    });
+}, { threshold: 0.5 });
+
+document.querySelectorAll('[data-count]').forEach(function(el) {
+    counterObserver.observe(el);
+});
+
+/* ─── PROGRESS BARS ─── */
+var progressObserver = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+        if (!entry.isIntersecting) return;
+        entry.target.querySelectorAll('.progress-bar-fill').forEach(function(bar) {
+            bar.style.width = bar.dataset.width + '%';
+        });
+    });
+}, { threshold: 0.3 });
+
+document.querySelectorAll('.about-progress').forEach(function(el) {
+    progressObserver.observe(el);
+});
+
+/* ─── SMOOTH SCROLL FIX ─── */
+document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
+    anchor.addEventListener('click', function(e) {
+        var targetId = this.getAttribute('href');
+        if (targetId === '#') return;
+        var target = document.querySelector(targetId);
+        if (!target) return;
+        e.preventDefault();
+        var headerHeight = document.getElementById('header').offsetHeight;
+        var targetPosition = target.getBoundingClientRect().top + window.pageYOffset - headerHeight;
+        window.scrollTo({ top: targetPosition, behavior: 'smooth' });
+    });
+});
+
+</script>
+</body>
+</html>

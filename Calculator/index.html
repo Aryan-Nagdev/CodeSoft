@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CalcX — Modern Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Rajdhani:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- Animated background particles -->
+  <div class="bg-layer">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="grid-lines"></div>
+  </div>
+
+  <!-- Floating brand label -->
+  <div class="brand">
+    <i class="fa-solid fa-calculator"></i>
+    <span>CalcX</span>
+  </div>
+
+  <!-- Main Calculator Card -->
+  <div class="calc-wrapper">
+    <div class="calc-card">
+
+      <!-- Top glow bar -->
+      <div class="top-bar"></div>
+
+      <!-- Header -->
+      <div class="calc-header">
+        <div class="header-dots">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+        </div>
+        <span class="calc-title">CALCULATOR</span>
+        <div class="mode-toggle" id="modeToggle" title="Toggle Theme">
+          <i class="fa-solid fa-moon" id="modeIcon"></i>
+        </div>
+      </div>
+
+      <!-- Display -->
+      <div class="display-container">
+        <div class="display-inner">
+          <div class="expression" id="expression">0</div>
+          <div class="result-preview" id="resultPreview"></div>
+          <div class="display-main" id="display">0</div>
+        </div>
+        <div class="display-decor">
+          <span class="decor-line"></span>
+          <span class="decor-dot"></span>
+        </div>
+      </div>
+
+      <!-- Quick action row -->
+      <div class="quick-row">
+        <button class="quick-btn" id="historyBtn" title="History">
+          <i class="fa-solid fa-clock-rotate-left"></i>
+        </button>
+        <button class="quick-btn" id="copyBtn" title="Copy result">
+          <i class="fa-regular fa-copy"></i>
+        </button>
+        <button class="quick-btn" id="signBtn" title="Toggle sign">+/−</button>
+        <button class="quick-btn" id="percentBtn" title="Percent">
+          <i class="fa-solid fa-percent"></i>
+        </button>
+      </div>
+
+      <!-- Buttons Grid -->
+      <div class="btn-grid">
+
+        <!-- Row 1 -->
+        <button class="btn btn-func" data-action="clear">AC</button>
+        <button class="btn btn-func" data-action="backspace">
+          <i class="fa-solid fa-delete-left"></i>
+        </button>
+        <button class="btn btn-func" data-action="sqrt">
+          <i class="fa-solid fa-square-root-variable"></i>
+        </button>
+        <button class="btn btn-op" data-action="÷">
+          <i class="fa-solid fa-divide"></i>
+        </button>
+
+        <!-- Row 2 -->
+        <button class="btn btn-num" data-value="7">7</button>
+        <button class="btn btn-num" data-value="8">8</button>
+        <button class="btn btn-num" data-value="9">9</button>
+        <button class="btn btn-op" data-action="×">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <!-- Row 3 -->
+        <button class="btn btn-num" data-value="4">4</button>
+        <button class="btn btn-num" data-value="5">5</button>
+        <button class="btn btn-num" data-value="6">6</button>
+        <button class="btn btn-op" data-action="−">
+          <i class="fa-solid fa-minus"></i>
+        </button>
+
+        <!-- Row 4 -->
+        <button class="btn btn-num" data-value="1">1</button>
+        <button class="btn btn-num" data-value="2">2</button>
+        <button class="btn btn-num" data-value="3">3</button>
+        <button class="btn btn-op" data-action="+">
+          <i class="fa-solid fa-plus"></i>
+        </button>
+
+        <!-- Row 5 -->
+        <button class="btn btn-num btn-zero" data-value="0">0</button>
+        <button class="btn btn-num" data-value=".">.</button>
+        <button class="btn btn-eq" data-action="=">=</button>
+
+      </div>
+
+      <!-- Bottom bar -->
+      <div class="calc-footer">
+        <span><i class="fa-solid fa-microchip"></i> CodSoft Internship — Level 1 Task 3</span>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- History Panel -->
+  <div class="history-panel" id="historyPanel">
+    <div class="history-header">
+      <span><i class="fa-solid fa-clock-rotate-left"></i> History</span>
+      <button class="close-btn" id="closeHistory"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="history-list" id="historyList">
+      <p class="no-history">No calculations yet.</p>
+    </div>
+    <button class="clear-history-btn" id="clearHistory">
+      <i class="fa-solid fa-trash"></i> Clear History
+    </button>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast">Copied!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
